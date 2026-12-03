@@ -1,6 +1,6 @@
 ---
 layout : post
-title : "파이콘 대만·홍콩 2026을 다녀와서: 그래서 파이콘 한국은 뭐가 다를까?"
+title : "파이콘 대만·홍콩 2026을 다녀와서: 파이콘 한국이 배워 온 것들"
 author : "정미르"
 image : "/assets/2026/pycon-tw-hk-2026/kr-organizers.jpg"
 ---
